@@ -1,0 +1,25 @@
+.library {
+  overflow: hidden;
+  padding: 40px 0;
+}
+
+.library h2 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+}
+
+.library p {
+  font-size: 1.2rem;
+}
+
+.leftSection {
+  margin: 0 30px 0 10%;
+}
+
+.imageContainer {
+  background-image: url("../../../public/images/library.avif");
+  border-radius: 50px 0 0 50px;
+  background-size: contain;
+  height: 50vh;
+  width: 50vw;
+}

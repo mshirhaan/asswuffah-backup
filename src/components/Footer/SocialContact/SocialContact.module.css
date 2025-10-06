@@ -1,0 +1,18 @@
+.socialContact {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-weight: 700;
+}
+
+.socialContact h2 {
+  color: var(--secondary-color);
+  margin: 0;
+  font-size: 1rem;
+}
+
+.socialContact p:hover {
+  transition: transform 0.2s ease;
+  color: var(--secondary-color);
+  transform: scale(1.2);
+}

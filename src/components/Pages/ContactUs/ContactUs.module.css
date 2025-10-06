@@ -1,0 +1,48 @@
+.contactUsContainer {
+  padding-top: 148px;
+  padding-bottom: 50px;
+  background-color: white;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.677);
+}
+
+.contactUsForm {
+  display: flex;
+  flex-direction: column;
+
+  width: 50%;
+  padding-left: 10%;
+}
+
+.contactUsForm p {
+  color: var(--primary-color);
+}
+
+.contactUsForm h1 {
+  font-size: 3rem;
+  margin-bottom: 5px;
+  color: var(--primary-color);
+}
+
+.contactUsForm {
+  color: white;
+}
+
+.contactUsForm button {
+  max-width: fit-content;
+  background-color: var(--secondary-color);
+  border: 0;
+  color: white;
+  margin: 10px 0;
+  border-radius: 2px;
+}
+
+.contactUsForm button:hover {
+  background-color: var(--primary-color);
+
+}
+
+@media (max-width: 40rem) {
+  .contactUsForm {
+    width: 80%;
+  }
+}

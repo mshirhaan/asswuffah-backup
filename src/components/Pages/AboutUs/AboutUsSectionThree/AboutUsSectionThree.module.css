@@ -1,0 +1,74 @@
+.aboutUsSectionThreeContainer {
+  background-color: var(--primary-color);
+  padding: 50px 0;
+  color: white;
+  text-align: center;
+}
+
+.aboutUsSectionThreeFlexContainer {
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+}
+
+.aboutUsSectionThreeContainerLeft {
+  width: 50%;
+}
+
+.aboutUsSectionThreeContainer h1 {
+  font-size: 3rem;
+}
+
+.aboutUsSectionThreeContainer ul {
+  padding: 0;
+}
+
+.aboutUsSectionThreeContainerBg {
+  background-image: url("../../../../../public/images/about-us-students-bg.png");
+  height: 50vw;
+  width: 50%;
+  background-size: cover;
+  background-position: 100%;
+}
+
+@media (max-width: 55rem) {
+  .aboutUsSectionThreeContainerLeft {
+    width: 100%;
+  }
+
+  .aboutUsSectionThreeContainerBg {
+    display: none;
+  }
+
+  .aboutUsSectionThreeFlexContainer {
+    padding: 0 30px 0 0;
+  }
+
+  .aboutUsSectionThreeContainer h1 {
+    font-size: 2rem;
+  }
+
+  .aboutUsSectionThreeContainer p {
+    font-size: 1rem;
+  }
+}
+
+.whatWeDoContainerMobile {
+  display: none;
+}
+
+@media (max-width: 50rem) {
+  .whatWeDoContainerMobile {
+    display: block;
+  }
+
+  .whatWeDoContainerDesktop {
+    display: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .aboutUsSectionThreeFlexContainer {
+    padding: 0;
+  }
+}

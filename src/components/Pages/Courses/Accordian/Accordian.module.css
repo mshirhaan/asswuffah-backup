@@ -1,0 +1,42 @@
+.accordion {
+  display: flex;
+  flex-direction: column;
+
+  margin: 40px;
+  color: white;
+}
+
+.accordion-item:nth-child(even) {
+  background-color: var(--primary-color);
+}
+.accordion-item:nth-child(odd) {
+  background-color: var(--secondary-color);
+}
+
+.accordion-item {
+  padding: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  overflow: hidden; /* Ensure content doesn't overflow when hidden */
+}
+
+.accordion-title {
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+
+.accordion-content {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.accordion-item.expanded {
+}
+
+.accordion-item.expanded .accordion-content {
+  max-height: 1000px;
+  opacity: 1;
+}

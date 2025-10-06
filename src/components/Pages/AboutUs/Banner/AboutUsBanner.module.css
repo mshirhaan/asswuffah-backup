@@ -1,0 +1,63 @@
+.aboutUsBannerContainer {
+  padding: 0 0 40px 100px;
+  overflow: hidden;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+}
+
+.bannerText {
+  width: 50%;
+}
+.bannerText h1 {
+  color: var(--primary-color);
+  text-transform: uppercase;
+  font-size: 3rem;
+}
+
+.bannerText p {
+  padding-right: 30%;
+}
+
+.bannerImage {
+  background-image: url("/public/images/about-us.avif");
+  height: 50vh;
+  width: 50%;
+  border-radius: 50px 0 0 50px;
+  background-position: 40% 46%;
+  background-size: 130%;
+}
+
+@media (max-width: 40rem) {
+  .bannerImage {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .banner {
+    flex-direction: column;
+  }
+
+  .aboutUsBannerContainer {
+    padding-left: 0;
+  }
+
+  .bannerText {
+    width: 90%;
+  }
+
+  .bannerText p,
+  .bannerText h1 {
+    text-align: center;
+  }
+
+  .bannerText p {
+    padding-right: 0;
+  }
+
+  .bannerText h1 {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,10 @@
+.container {
+  padding-top: 148px;
+  padding-bottom: 50px;
+}
+
+.container h1 {
+  text-align: center;
+  color: var(--primary-color);
+  text-transform: uppercase;
+}

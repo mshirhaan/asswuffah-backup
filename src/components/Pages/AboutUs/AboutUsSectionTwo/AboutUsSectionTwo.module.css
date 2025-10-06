@@ -1,0 +1,72 @@
+.sectionCardContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+
+.sectionCardContainer h2 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+.sectionCardOne,
+.sectionCardTwo,
+.sectionCardThree {
+  width: 25%;
+  background-color: var(--secondary-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 42vh;
+  padding: 20px;
+  transition: transform 0.2s ease;
+}
+
+.sectionCardOne {
+  border-radius: 40px 0 0 40px;
+  z-index: 1;
+}
+
+.sectionCardThree {
+  border-radius: 0 40px 40px 0;
+  z-index: 1;
+}
+.sectionCardTwo {
+  border-radius: 40px;
+  background-image: url("../../../../../public/images/students.jpeg");
+  background-size: cover;
+  height: 50vh;
+  margin: 5px;
+  z-index: 2;
+}
+
+.sectionCardOne:hover,
+.sectionCardThree:hover {
+  transform: scale(1.1, 1.1);
+}
+
+.sectionCardTwo:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 40rem) {
+  .sectionCardContainer {
+    font-size: 1.2rem;
+    padding: 0;
+    flex-direction: column;
+  }
+
+  .sectionCardOne,
+  .sectionCardTwo,
+  .sectionCardThree {
+    width: 80%;
+    border-radius: 20px;
+    margin: 30px 0;
+  }
+
+  .sectionCardTwo {
+    margin: 0;
+  }
+}

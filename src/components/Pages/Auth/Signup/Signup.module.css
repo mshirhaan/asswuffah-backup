@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  padding: 100px 0;
+  justify-content: space-around;
+}
+
+.container form {
+  width: 40%;
+}
+
+.container form button {
+  background-color: var(--secondary-color);
+  color: white;
+  padding: 10px;
+  height: 2.5rem;
+}
+
+.container h1 {
+  color: var(--primary-color);
+  text-align: center;
+}
+
+@media (max-width: 40rem) {
+  .container form {
+    width: 70%;
+  }
+}

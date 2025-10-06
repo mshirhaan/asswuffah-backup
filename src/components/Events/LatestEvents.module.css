@@ -1,0 +1,81 @@
+.eventsContainer {
+  display: flex;
+  background-color: var(--primary-color);
+  padding: 60px 0;
+  color: white;
+}
+
+.imageContainer {
+  background-image: url("../../../public/images/soul-poster.png");
+  background-size: cover;
+  background-position: 100%;
+  background-repeat: no-repeat;
+  width: 50vw;
+  height: 70vh;
+  margin-right: 40px;
+  flex-shrink: 0;
+  border-radius: 0 40px 40px 0;
+}
+
+.eventsContainer p {
+  width: 70%;
+  font-size: 1.2rem;
+}
+
+.btn {
+  color: white;
+  display:flex;/*CSS3*/
+  align-items:center;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 13.3px;
+  padding: 0 20px;
+  border-radius: 30px;
+  background-color: var(--secondary-color);
+  position: relative;
+  height: 3rem;
+  width: 4rem;
+}
+
+.btn:hover {
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 57rem) {
+  .imageContainer {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 40rem) {
+  .imageContainer {
+    width: 90%;
+    height: 38vh;
+    margin: auto;
+    border-radius: 20px;
+  }
+
+  .eventsContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .eventsContainer p {
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 40px;
+  }
+
+  .eventsContainer .details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    position: static;
+    margin: 40px;
+  }
+}

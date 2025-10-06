@@ -1,0 +1,59 @@
+.container {
+  height: 100vh;
+}
+
+.container video {
+  position: absolute;
+  top: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.container h1 {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.6rem;
+  position: relative;
+  top: 20vh;
+  color: white;
+}
+
+.container .countBtn {
+  top: 40vh;
+  left: 50%;
+}
+
+.container .submitBtn {
+  top: 10vh;
+  left: 50%;
+}
+
+.container button {
+  position: relative;
+  transform: translateX(-50%);
+  background-color: green;
+  border: none;
+  padding: 10px;
+  width: 30%;
+  cursor: pointer;
+  color: white;
+  font-family: inherit;
+  height: 3rem;
+}
+
+.submitBtn {
+  position: absolute;
+  top: 100px;
+}

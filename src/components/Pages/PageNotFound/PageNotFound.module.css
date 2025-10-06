@@ -1,0 +1,19 @@
+.container {
+  padding: 148px 20px 100px 20px;
+  text-align: center;
+  color: var(--primary-color);
+}
+
+.image {
+  height: 40vh;
+  margin: 0 auto;
+  display: block;
+}
+
+.link {
+  color: var(--secondary-color);
+}
+
+.link:hover {
+  color: var(--primary-color);
+}

@@ -1,0 +1,27 @@
+.whatWeDoItem {
+  display: flex;
+  align-items: center;
+  margin: 5% 0;
+}
+
+.whatWeDoItem p {
+  margin: 0;
+  text-align: left;
+  font-size: 1.2rem;
+}
+
+.whatWeDoItem .icon {
+  height: 100px;
+}
+
+@media (max-width: 50rem) {
+
+  .whatWeDoItem{
+    flex-direction: column;
+  }
+
+
+  .whatWeDoItem p {
+    text-align: center;
+  }
+}

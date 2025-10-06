@@ -1,0 +1,87 @@
+.heroImageContainer {
+  height: 100vh;
+  padding-left: 6%;
+
+  background: url("../../../public/images/home-desktop-bg.avif") 100% / cover
+      no-repeat,
+    gray;
+  background-position: center;
+}
+
+.heroImageContainer h1 {
+  letter-spacing: 3px;
+  font-family: "League Spartan", sans-serif;
+  font-size: 6vw;
+  word-wrap: break-word;
+  padding-top: calc(19vh + 10%);
+  margin: 0;
+}
+
+.heroImageContainerText {
+  width: 50%;
+}
+
+.primary {
+  color: var(--primary-color);
+}
+
+.secondary {
+  color: var(--secondary-color);
+}
+
+@media (max-width: 59rem) {
+  .heroImageContainer {
+    background: url("../../../public/images/home-mobile-bg.avif") 100% / cover
+        no-repeat,
+      gray;
+    background-position: 30% 0%;
+  }
+
+  .heroImageContainerText {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .heroImageContainerText h1 {
+    font-size: 7vw;
+    padding-top: calc(19vh+12%);
+  }
+
+  .heroImageContainerText p {
+    padding: 10% 10% 10% 0;
+    padding-right: 6%;
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 50rem) {
+  .heroImageContainer {
+    height: 100vw;
+  }
+}
+
+@media (max-width: 40rem) {
+  .heroImageContainer {
+    height: 110vw;
+  }
+}
+
+@media (max-width: 30rem) {
+  .heroImageContainer {
+    height: 122vw;
+  }
+  .heroImageContainerText h1 {
+    padding-top: calc(19vh);
+  }
+}
+
+@media (max-width: 20rem) {
+  .heroImageContainer {
+    height: 140vw;
+  }
+}

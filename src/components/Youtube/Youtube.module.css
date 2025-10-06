@@ -1,0 +1,51 @@
+.playerContainer {
+  display: grid;
+  grid-template-columns: 3fr 1fr; /* Left side takes twice the width of the right side */
+  gap: 20px; /* Gap between the video player and playlists */
+  max-width: 1200px; /* Set the max width of the container */
+  /* Center the container horizontally */
+  padding: 160px 10%;
+  height: 100%;
+  background-color: rgb(36 42 46);
+  color: white;
+}
+
+.videoPlayer {
+  /* Your styling for the big video player goes here */
+  /* border: 2px solid red; */
+}
+
+.videoPlayer iframe {
+  width: 100%;
+  height: 35vw;
+}
+
+.playlist {
+  /* Your styling for the small playlist column goes here */
+  /* border: 2px solid red; */
+  height: 500px;
+  overflow-y: auto;
+}
+
+/* Optional: Add some styling for the playlist items */
+.playlist ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.playlist li {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 59rem) {
+  .playerContainer {
+    grid-template-columns: 1fr; /* Left side takes twice the width of the right side */
+    max-width: 1200px; /* Set the max width of the container */
+  }
+
+  .videoPlayer iframe {
+    width: 100%;
+    height: 50vh;
+  }
+}

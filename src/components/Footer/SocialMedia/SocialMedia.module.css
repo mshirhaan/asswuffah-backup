@@ -1,0 +1,36 @@
+.socialMedia {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.socialMedia h2 {
+  color: var(--secondary-color);
+  margin: 0;
+  font-size: 1rem;
+}
+
+.socialMedia .icons {
+  display: flex;
+  justify-content: space-around;
+  margin: 16px;
+  font-size: 2rem;
+}
+
+.icons svg {
+  margin: 0 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icons svg:hover {
+ color: var(--secondary-color);
+ transform: scale(1.2);
+}
+
+@media (max-width: 40rem) {
+  .socialMedia .icons {
+    width: 30%;
+    margin: 10px auto;
+  }
+}

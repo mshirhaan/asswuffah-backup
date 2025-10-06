@@ -1,0 +1,38 @@
+.container {
+  padding-top: 148px;
+  color: var(--primary-color);
+  background-color: rgb(234, 232, 232);
+}
+
+.container h1 {
+  text-align: center;
+}
+
+.bookContainer {
+  display: flex;
+  align-items: center;
+  padding: 10px 50px;
+  border-bottom: 1px ridge rgba(128, 128, 128, 0.25);
+}
+.bookContainer img {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  height: 250px;
+  margin: 10px;
+  border-radius: 10px;
+  margin-right: 80px;
+}
+
+@media (max-width: 40rem) {
+  .bookContainer {
+    flex-direction: column;
+  }
+  .bookContainer img {
+    margin-right: 0;
+  }
+
+  .bookContainer div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}

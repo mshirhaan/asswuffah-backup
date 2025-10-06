@@ -1,0 +1,42 @@
+.aboutUsSectionOneContainer {
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.aboutUsSectionOneContainer h1 {
+  font-size: 3rem;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  line-break: strict;
+}
+
+.aboutUsSectionOneContainer p {
+  font-size: 1.2rem;
+  padding: 10px 100px;
+}
+
+.aboutUsSectionOneContainer .btn {
+  background-color: var(--secondary-color);
+  color: white;
+  height: 4rem;
+  padding: 0 1rem;
+  font-size: 1.2rem;
+}
+
+.aboutUsSectionOneContainer .btn:hover {
+  background-color: var(--primary-color);
+}
+
+@media (max-width: 40rem) {
+  .aboutUsSectionOneContainer h1 {
+    font-size: 7vw;
+  }
+
+  .aboutUsSectionOneContainer p {
+    font-size: 1rem;
+    padding: 0;
+  }
+}

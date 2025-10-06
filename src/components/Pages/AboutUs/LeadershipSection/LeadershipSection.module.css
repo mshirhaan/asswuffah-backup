@@ -1,0 +1,80 @@
+.leadershipSectionContainer {
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.leadershipCardContainer {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+.leadershipSectionContainer h1 {
+  font-size: 3rem;
+  color: var(--primary-color);
+}
+
+.leadershipCardLeft {
+  width: 40%;
+  max-width: 30vw;
+  border-radius: 50px;
+  background-image: url("../../../../../public/images/leadership-rahseed-ustad.jpeg");
+  background-size: cover;
+  background-position: 50%;
+  height: 60vh;
+  margin-right: 20px;
+  transition: transform 0.3s ease;
+}
+
+.leadershipCardLeft:hover,
+.leadershipCardRight:hover {
+  transform: scale(1.1);
+}
+
+.leadershipCardRight {
+  max-width: 30vw;
+  transition: transform 0.3s ease;
+  width: 40%;
+  border-radius: 50px;
+  background-color: var(--primary-color);
+  color: white;
+  box-sizing: border-box;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.leadershipDetails {
+  background-color: var(--secondary-color);
+  color: black;
+  padding: 10px;
+}
+
+@media (max-width: 52rem) {
+  .leadershipCardContainer {
+    flex-direction: column;
+  }
+
+  .leadershipCardLeft,
+  .leadershipCardRight {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0;
+    background-color: white;
+    color: black;
+    font-style: italic;
+  }
+
+  .leadershipSectionContainer h1 {
+    font-size: 2rem;
+  }
+
+  .leadershipSectionContainer {
+    padding: 0;
+  }
+}

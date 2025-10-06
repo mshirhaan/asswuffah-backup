@@ -1,0 +1,46 @@
+.welcomeBox {
+  padding: 50px 0 50px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 40%;
+  border-radius: 0 130px 0 130px;
+  background-image: linear-gradient(
+    to left bottom,
+    var(--secondary-color),
+    var(--primary-color)
+  );
+  height: 50vh;
+}
+
+.welcomeBox h2 {
+  color: white;
+  font-size: 2rem;
+}
+
+.authBtns {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.loginBtn,
+.signupBtn {
+  color: white;
+  text-transform: uppercase;
+  display: inline-block;
+  line-height: 50px;
+  padding: 0 20px;
+}
+
+.authBtns .active {
+  border-radius: 50px 0 0 50px;
+  background-color: white;
+  color: var(--primary-color);
+}
+
+@media (max-width: 40rem) {
+  .welcomeBox {
+    display: none;
+  }
+}

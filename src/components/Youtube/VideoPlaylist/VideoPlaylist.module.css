@@ -1,0 +1,26 @@
+.playlistCard {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.playlistCard img {
+  width: 100%;
+}
+
+.playlistCard h3 {
+  font-size: 0.75rem;
+  margin-left: 5px;
+}
+
+@media (max-width: 59rem) {
+  .playlistCard {
+    justify-content: center;
+    align-self: center;
+  }
+
+  .playlistCard h3 {
+    font-size: 1rem;
+    margin-top: 0;
+  }
+}
